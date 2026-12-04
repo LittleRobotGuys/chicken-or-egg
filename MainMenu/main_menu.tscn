@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dma6hyhrmy20l"]
+
+[ext_resource type="Script" uid="uid://ddophkckm6ubs" path="res://MainMenu/main_menu.gd" id="1_nhkf3"]
+
+[node name="MainMenu" type="Control" unique_id=1755610554]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nhkf3")
+
+[node name="Panel" type="Panel" parent="." unique_id=1385888429]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 250.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=619816332]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 25.0
+offset_right = 275.0
+offset_bottom = 225.0
+
+[node name="Label" type="Label" parent="Panel/VBoxContainer" unique_id=957213163]
+layout_mode = 2
+text = " Chicken or Egg"
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Panel/VBoxContainer" unique_id=2090364097]
+layout_mode = 2
+text = "Start"
+
+[node name="Button2" type="Button" parent="Panel/VBoxContainer" unique_id=1329471425]
+layout_mode = 2
+text = "Settings"
+
+[node name="Button3" type="Button" parent="Panel/VBoxContainer" unique_id=1288017964]
+layout_mode = 2
+text = "Login
+"
+
+[node name="Button4" type="Button" parent="Panel/VBoxContainer" unique_id=1053824241]
+layout_mode = 2
+text = "Exit"
